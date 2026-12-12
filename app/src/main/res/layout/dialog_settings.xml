@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="vertical" android:padding="20dp">
+    <Switch android:id="@+id/swHaptics" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Haptic feedback"/>
+    <Button android:id="@+id/btnChoose" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Choose paired device"/>
+    <Button android:id="@+id/btnReconnect" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Reconnect"/>
+    <TextView android:id="@+id/tvInfo" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="12dp" android:textSize="12sp"/>
+</LinearLayout>
